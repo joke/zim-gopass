@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-gopass/compare/v1.1.3...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([1c61264](https://github.com/joke/zim-gopass/commit/1c612642d99485e5106981c959bc1b8b86f7743a))
+
+
+### Bug Fixes
+
+* regenerate cached files reliably ([85d50cd](https://github.com/joke/zim-gopass/commit/85d50cd4e54aab3a7f87ebc5a344df7c97071a4b))
+* skip dotfiles in the zsh hooks ([9feae65](https://github.com/joke/zim-gopass/commit/9feae6511bec56faf301a4e3b8fa73bd8944856f))
+
 ## [1.1.3](https://github.com/joke/zim-gopass/compare/v1.1.2...v1.1.3) (2023-03-12)
 
 
